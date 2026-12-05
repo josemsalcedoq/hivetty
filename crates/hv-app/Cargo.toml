@@ -18,8 +18,8 @@ workspace = true
 [dependencies]
 anyhow = "1.0.104"
 arboard = "3.7.0"
-egui = "0.37"
-egui-winit = { version = "0.37", features = ["accesskit"] }
+egui = "0.38"
+egui-winit = { version = "0.38", features = ["accesskit"] }
 env_logger = "0.11.12"
 hv-agents = { version = "0.0.0", path = "../hv-agents" }
 hv-config = { version = "0.0.0", path = "../hv-config" }
@@ -41,7 +41,7 @@ serde_json = "1.0.154"
 winit = "0.30"
 
 [target.'cfg(target_os = "macos")'.dependencies]
-muda = { version = "0.21.2", default-features = false }
+muda = { version = "0.22.0", default-features = false }
 
 # Packaging with cargo-packager (SP-7, docs/spikes/SP-7.md). Paths are relative to this
 # crate. The binaries come from `target/release`, built before `cargo packager --release`;
