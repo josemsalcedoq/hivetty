@@ -42,7 +42,7 @@ jobs:
             libfontconfig1-dev libxkbcommon-dev libwayland-dev libx11-dev \
             libvulkan-dev mesa-vulkan-drivers
 
-      - uses: taiki-e/install-action@25f51f6b1bf4e18876107cece836f4f77ac17c8c # v2.90.7
+      - uses: taiki-e/install-action@fe39cc19c8f6b1bc171c48a13a5da942d7cdecbd # v2.91.13
         with:
           tool: cargo-nextest,cargo-deny
 
